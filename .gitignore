@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.DS_Store
+
+# big installers / binaries
+*.run
+
+# checkpoints / weights
+cpkt/
+*.ckpt
+*.pth
+*.pt
